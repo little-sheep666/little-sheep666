@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322" height="104.16" viewBox="0 0 322 104.16" role="img" aria-labelledby="title">
+<title id="title">Supporting the supporters: Responsible AI for empowering online mental health volunteers through human-LLM collaboration</title>
+<!-- Source Han Serif SC · 思源宋体 -->
+<style>svg{fill:#1f2328}.link{fill:#0969da}@media(prefers-color-scheme:dark){svg{fill:#e6edf3}.link{fill:#58a6ff}}</style>
+<defs>
+<path id="B52" d="M277 -19C453 -19 555 68 555 198C555 307 503 366 352 432L302 454C229 486 187 525 187 596C187 675 249 719 338 719C368 719 391 715 415 704L458 547H511L518 703C466 739 400 759 322 759C171 759 63 686 63 555C63 441 131 375 260 318L306 298C396 259 426 223 426 154C426 70 366 22 264 22C221 22 189 27 154 42L111 205H58L52 41C108 4 195 -19 277 -19Z"/>
+<path id="B86" d="M448 -12 646 -1V28L578 35V389L582 535L571 545L374 517V493L446 482L442 120C407 83 366 60 322 60C267 60 235 89 235 178V389L240 535L228 545L28 520V494L102 481L99 188C98 37 157 -16 256 -16C333 -16 395 25 443 86Z"/>
+<path id="B81" d="M395 -16C527 -16 632 93 632 271C632 449 538 552 416 552C352 552 292 528 245 474L237 541L224 550L30 495V471L109 464C111 415 112 375 112 309V-14L110 -224L37 -231V-259H331V-231L247 -222L245 -13V55C289 5 340 -16 395 -16ZM247 445C286 483 318 491 353 491C436 491 487 429 487 270C487 104 428 47 347 47C308 47 278 55 247 82Z"/>
+<path id="B80" d="M311 -16C469 -16 583 90 583 270C583 449 459 552 311 552C164 552 40 448 40 270C40 92 152 -16 311 -16ZM311 17C230 17 183 100 183 268C183 437 230 518 311 518C392 518 439 437 439 268C439 100 392 17 311 17Z"/>
+<path id="B83" d="M106 0H340V30L247 39L245 235V323C268 398 298 443 342 473L350 464C375 432 397 412 430 412C475 412 495 442 497 485C487 534 450 552 406 552C344 552 277 498 245 403L237 542L224 550L28 495V471L106 464C109 415 110 377 110 310V235C110 180 109 95 108 37L35 30V0Z"/>
+<path id="B85" d="M245 -16C314 -16 360 9 389 56L374 73C347 52 329 43 302 43C261 43 236 67 236 124V496H366V536H236L238 696H151L108 537L14 528V496H101V235C101 195 100 169 100 132C100 29 149 -16 245 -16Z"/>
+<path id="B74" d="M175 655C217 655 251 685 251 729C251 770 217 801 175 801C133 801 99 770 99 729C99 685 133 655 175 655ZM110 0H316V30L249 36C248 94 247 180 247 235V388L251 542L238 550L31 497V473L110 466C112 418 113 375 113 308V235L111 37L39 30V0Z"/>
+<path id="B79" d="M450 0H656V30L590 36C588 93 587 177 587 235V361C587 493 527 552 435 552C369 552 310 526 243 450L237 542L224 550L28 495V471L106 464C109 415 110 376 110 310V235C110 180 109 94 108 37L36 30V0H311V30L247 36L245 235V417C295 464 342 484 376 484C427 484 453 454 453 370V235L451 37L381 30V0Z"/>
+<path id="B72" d="M272 220C209 220 175 278 175 369C175 464 212 521 273 521C333 521 371 465 371 369C371 278 334 220 272 220ZM272 189C417 189 492 265 492 369C492 412 479 450 457 479L576 470V540L559 551L433 504C397 534 344 552 273 552C128 552 53 476 53 369C53 303 83 248 142 217C81 173 60 132 60 89C60 44 85 12 133 -5C63 -36 29 -78 29 -128C29 -201 82 -259 255 -259C455 -259 568 -159 568 -55C568 31 509 91 359 91H213C159 91 137 110 137 143C137 167 145 185 162 208C192 196 229 189 272 189ZM153 -15C178 -21 202 -21 248 -21H363C436 -21 459 -59 459 -96C459 -170 391 -218 255 -218C165 -218 112 -180 112 -106C112 -68 126 -44 153 -15Z"/>
+<path id="B73" d="M452 0H659V30L593 36L591 235V359C591 495 530 552 436 552C363 552 306 521 244 449V651L247 810L234 819L34 780V753L112 748V235L110 37L38 30V0H312V30L249 36C248 93 247 179 247 235V418C295 464 340 484 376 484C425 484 456 454 456 370V235C456 177 455 93 454 37L384 30V0Z"/>
+<path id="B70" d="M316 -16C415 -16 490 29 532 110L514 123C479 76 432 48 361 48C261 48 186 113 182 270H529C533 288 535 306 535 331C535 455 456 552 309 552C167 552 40 449 40 269C40 84 154 -16 316 -16ZM182 305C187 452 240 518 304 518C368 518 408 468 408 380C408 326 396 305 353 305Z"/>
+<path id="B84" d="M232 -16C379 -16 463 52 463 158C463 236 420 288 316 321L260 339C183 363 160 392 160 432C160 483 200 516 267 516C297 516 320 510 345 498L376 388H427L433 507C377 536 329 552 264 552C126 552 49 480 49 382C49 301 102 251 189 224L245 205C325 181 346 151 346 107C346 51 303 20 223 20C188 20 161 26 134 37L107 160H50L45 30C102 0 159 -16 232 -16Z"/>
+<path id="B27" d="M168 -16C214 -16 249 20 249 65C249 110 214 147 168 147C121 147 86 110 86 65C86 20 121 -16 168 -16ZM168 373C214 373 249 409 249 453C249 499 214 536 168 536C121 536 86 499 86 453C86 409 121 373 168 373Z"/>
+<path id="B51" d="M45 708 140 699C141 597 141 496 141 394V346C141 243 141 141 140 42L45 33V0H380V33L284 42C281 142 281 244 281 349H339C420 349 445 312 462 230L498 81C508 11 551 -13 634 -13C680 -13 707 -8 742 0V33L650 39L611 210C592 302 559 352 446 368C594 392 651 468 651 553C651 672 557 741 387 741H45ZM284 704H354C463 704 517 649 517 550C517 459 466 384 354 384H281C281 501 281 603 284 704Z"/>
+<path id="B67" d="M403 -16C538 -16 632 107 632 271C632 451 538 552 414 552C353 552 294 528 244 476V651L247 810L234 819L34 780V753L112 747V235C112 179 111 94 110 36L38 30V0L226 -13L244 62C289 9 344 -16 403 -16ZM247 451C288 485 318 491 350 491C431 491 489 427 489 273C489 95 422 47 348 47C312 47 280 59 247 90Z"/>
+<path id="B77" d="M109 0H325V30L250 36C248 100 247 172 247 235V651L251 810L236 819L34 780V753L112 748V235L110 37L34 30V0Z"/>
+<path id="B34" d="M328 622 440 275H219ZM412 0H736V33L658 41L419 745H331L98 44L13 33V0H240V33L146 44L208 241H450L514 44L412 33Z"/>
+<path id="B42" d="M45 708 140 699C142 597 142 496 142 394V346C142 243 142 141 140 42L45 33V0H380V33L286 42C284 143 284 245 284 347V394C284 497 284 599 286 699L380 708V741H45Z"/>
+<path id="B71" d="M109 0H345V30L250 38C248 104 247 170 247 235V496H384V536H246C242 644 250 711 282 761C291 774 305 787 321 796L338 769C364 722 392 704 426 704C467 704 490 729 491 763C479 811 428 830 372 830C314 830 258 812 207 765C158 722 125 656 114 537L28 528V496H112V235C112 169 111 103 110 37L34 30V0Z"/>
+<path id="B78" d="M776 0H979V30L914 36L912 235V357C912 492 861 552 756 552C685 552 625 521 568 447C548 519 500 552 427 552C356 552 297 516 244 451L237 542L224 550L28 495V471L106 464C110 415 110 377 110 311V235C110 180 109 94 108 37L36 30V0H311V30L247 36L245 235V415C288 459 332 483 371 483C421 483 447 450 447 362V235C447 177 446 94 445 37L374 30V0H645V30L581 36C579 93 578 177 578 235V361C578 381 577 399 574 416C620 462 662 483 702 483C753 483 779 455 779 362V235L777 37L710 30V0Z"/>
+<path id="B88" d="M665 506 753 497 643 130 517 498 598 506V536H350V506L423 498L301 129L185 499L269 506V536H-8V506L47 500L225 -3H283L429 404L568 -3H626L796 496L870 506V536H665Z"/>
+<path id="B66" d="M466 -15C522 -15 558 5 582 53L565 67C547 41 535 34 520 34C498 34 486 48 486 95V356C486 494 428 552 295 552C154 552 72 496 59 406C67 376 89 360 120 360C154 360 182 382 186 439L195 512C215 516 232 518 250 518C327 518 355 488 355 381V327L245 298C93 255 43 204 43 118C43 34 103 -16 187 -16C263 -16 304 16 358 74C371 18 405 -15 466 -15ZM355 104C306 57 277 45 250 45C201 45 169 75 169 136C169 203 206 248 277 277C297 284 325 293 355 301Z"/>
+<path id="B87" d="M377 506 458 497 333 130 195 497 278 506V536H-9V506L49 499L253 -3H312L501 496L572 506V536H377Z"/>
+<path id="B14" d="M44 248H325V314H44Z"/>
+<path id="B45" d="M45 708 140 699C141 598 141 496 141 394V326L140 42L46 33L45 0H606L607 214H556L513 37H285C284 140 284 242 284 337V400L285 699L386 708V741H45Z"/>
+<path id="B46" d="M715 0H956V33L861 42C859 141 859 243 859 346V394C859 496 859 598 861 699L954 708V741H715L501 182L286 741H41V708L139 698L136 45L30 33V0H292V33L181 46V360L176 648L430 0H475L721 649L718 326C717 242 718 143 716 41L623 33V0Z"/>
+<path id="B68" d="M308 -16C415 -16 480 24 528 108L510 121C472 74 424 48 365 48C254 48 182 132 182 278C182 429 251 518 345 518C359 518 372 517 385 513L400 437C404 376 432 356 469 356C499 356 519 370 528 402C512 488 432 552 329 552C173 552 40 450 40 260C40 83 158 -16 308 -16Z"/>
+</defs>
+<use xlink:href="#B52" class="link" transform="translate(0.5 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B86" class="link" transform="translate(9.583 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B81" class="link" transform="translate(19.937 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B81" class="link" transform="translate(30.2135 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(40.676 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(50.3325 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(58.2375 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B74" class="link" transform="translate(64.329 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(69.7385 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B72" class="link" transform="translate(80.356 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(93.469 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B73" class="link" transform="translate(99.5605 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(110.209 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B84" class="link" transform="translate(122.95 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B86" class="link" transform="translate(130.6225 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B81" class="link" transform="translate(140.9765 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B81" class="link" transform="translate(151.253 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(161.7155 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(171.372 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(179.277 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(185.3685 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(194.2345 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B84" class="link" transform="translate(201.8605 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B27" class="link" transform="translate(209.595 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B51" class="link" transform="translate(218.6625 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(230.0705 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B84" class="link" transform="translate(238.9365 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B81" class="link" transform="translate(246.516 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(256.9785 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(266.635 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B84" class="link" transform="translate(277.2525 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B74" class="link" transform="translate(284.987 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B67" class="link" transform="translate(290.3965 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B77" class="link" transform="translate(300.766 18.8015) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(306.2685 18.8015) scale(0.0155 -0.0155)"/>
+<rect class="link" x="0.5" y="21.1575" width="314.6345" height="0.651"/>
+<use xlink:href="#B34" class="link" transform="translate(0.5 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B42" class="link" transform="translate(11.97 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B71" class="link" transform="translate(22.448 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(28.4465 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(38.103 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(49.728 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B78" class="link" transform="translate(58.594 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B81" class="link" transform="translate(73.9855 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(84.448 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B88" class="link" transform="translate(94.0425 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(107.2175 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(116.0835 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B74" class="link" transform="translate(123.8335 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(129.243 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B72" class="link" transform="translate(139.8605 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(152.9735 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(162.63 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B77" class="link" transform="translate(173.2475 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B74" class="link" transform="translate(178.75 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(184.1595 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(194.777 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B78" class="link" transform="translate(207.518 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(223.142 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(232.008 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(242.5635 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B66" class="link" transform="translate(248.655 44.8415) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B77" class="link" transform="translate(257.7225 44.8415) scale(0.0155 -0.0155)"/>
+<rect class="link" x="0.5" y="47.1975" width="262.725" height="0.651"/>
+<use xlink:href="#B73" class="link" transform="translate(0.5 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(11.1485 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B66" class="link" transform="translate(19.968 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B77" class="link" transform="translate(29.0355 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(34.538 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B73" class="link" transform="translate(40.6295 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B87" class="link" transform="translate(55.153 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(63.74 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B77" class="link" transform="translate(73.35 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B86" class="link" transform="translate(78.7595 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(89.2685 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(99.824 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(105.9155 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B70" class="link" transform="translate(114.7815 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(123.6475 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B84" class="link" transform="translate(131.2735 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(142.883 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B73" class="link" transform="translate(148.9745 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(159.623 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(167.094 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B86" class="link" transform="translate(176.704 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B72" class="link" transform="translate(187.213 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B73" class="link" transform="translate(196.327 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B73" class="link" transform="translate(210.8505 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B86" class="link" transform="translate(221.437 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B78" class="link" transform="translate(231.946 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B66" class="link" transform="translate(247.508 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(256.5755 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B14" class="link" transform="translate(267.193 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B45" class="link" transform="translate(272.928 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B45" class="link" transform="translate(282.724 70.8815) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B46" class="link" transform="translate(292.6285 70.8815) scale(0.0155 -0.0155)"/>
+<rect class="link" x="0.5" y="73.2375" width="307.644" height="0.651"/>
+<use xlink:href="#B68" class="link" transform="translate(0.5 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(9.1955 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B77" class="link" transform="translate(18.8055 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B77" class="link" transform="translate(24.308 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B66" class="link" transform="translate(29.6865 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B67" class="link" transform="translate(38.754 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(49.232 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B83" class="link" transform="translate(58.8885 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B66" class="link" transform="translate(66.313 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B85" class="link" transform="translate(75.3805 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B74" class="link" transform="translate(81.472 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B80" class="link" transform="translate(86.8815 96.9215) scale(0.0155 -0.0155)"/>
+<use xlink:href="#B79" class="link" transform="translate(96.538 96.9215) scale(0.0155 -0.0155)"/>
+<rect class="link" x="0.5" y="99.2775" width="106.6555" height="0.651"/>
+</svg>

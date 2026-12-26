@@ -1,18 +1,18 @@
 # 杨昊霖 · Haolin Yang
 
-<img align="right" width="124" src="./images/haolin-yang.png" alt="青年创业者杨昊霖">
+<img align="right" width="120" src="./images/delin-capital.jpg" alt="杨昊霖在德林资本交流">
 
 **[远见科技（ValidFlow）](https://ccneed.ai/zh/about)创始人兼 CEO**，产品设计师、青年创业者、AI 领域研究者。
 
-杨昊霖与团队正在做 [**CCNeed**](https://ccneed.ai/)，一款面向全球品牌的 AI 消费者洞察产品。他关注用户表达与实际行为之间的差异。
+杨昊霖与团队正在开发 [**CCNeed**](https://ccneed.ai/)，一款面向全球品牌的 AI 消费者洞察产品。在他看来，AI 缩短了把想法做成产品的时间，却很难直接替团队决定哪一个想法值得投入。
 
-[CCNeed](https://ccneed.ai/)　·　[《证券时报》采访](https://www.stcn.com/article/detail/3684258.html)　·　[《小满书简》专访](https://mp.weixin.qq.com/s/xt_wt8n0zrfiMWOiClWMhQ)
+[中英双语个人网站](https://icnuvcafo3b9.feishuapp.com/app/app_17mrf6c8p60)　·　[奇绩创坛 F25](https://apply.miracleplus.com/high_quality_content/10765)　·　[25Under25](https://www.thepaper.cn/newsDetail_forward_34300733)　·　[《小满书简》专访](https://mp.weixin.qq.com/s/xt_wt8n0zrfiMWOiClWMhQ)
 
 <br clear="right">
 
 ## 远见科技与 CCNeed
 
-AI 缩短了把想法做成产品的时间，却很难直接替团队决定哪一个想法值得投入。杨昊霖在[一次关于消费者洞察的访谈](https://mp.weixin.qq.com/s/xt_wt8n0zrfiMWOiClWMhQ)中谈到，团队最初研究如何用 AI 模拟用户行为。第二次创业时，他们选择从消费者已经写下、拍下的使用经历入手。
+杨昊霖关注用户表达与实际行为之间的差异。他在[《小满书简》的访谈](https://mp.weixin.qq.com/s/xt_wt8n0zrfiMWOiClWMhQ)中谈到，团队最初研究如何用 AI 模拟用户行为。后来，他们选择先从消费者写下、拍下的真实使用经历入手。
 
 CCNeed 分析社交媒体和电商平台上的帖子、评论及音视频。产品团队可以回到具体的使用场景，看看消费者在哪一步遇到了困难，已有的解决方案为什么失效，又有多少人遇到了相似的问题。
 
@@ -20,7 +20,7 @@ CCNeed 分析社交媒体和电商平台上的帖子、评论及音视频。产�
 
 杨昊霖在接受[《证券时报》采访](https://www.stcn.com/article/detail/3684258.html)时谈到，公司已完成种子轮融资，正在建设面向全球市场的消费者需求 AI 知识库。
 
-远见科技已成为元气森林、公牛集团、自然堂等品牌的 AI 供应商。
+据远见科技介绍，公司已成为元气森林、公牛集团、自然堂等品牌的 AI 供应商。
 
 ## 从产品设计到两次创业
 
